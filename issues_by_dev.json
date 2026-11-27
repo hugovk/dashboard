@@ -1,8 +1,8 @@
 {
-  "last_update": "2026-11-26T02:30:06.245638+00:00",
+  "last_update": "2026-11-27T02:29:53.921108+00:00",
   "serhiy-storchaka": {
-    "issues": 153,
-    "prs": 139
+    "issues": 151,
+    "prs": 138
   },
   "terryjreedy": {
     "issues": 121,
@@ -17,7 +17,7 @@
     "prs": 2
   },
   "sobolevn": {
-    "issues": 53,
+    "issues": 54,
     "prs": 24
   },
   "ncoghlan": {
@@ -30,18 +30,18 @@
   },
   "vstinner": {
     "issues": 48,
-    "prs": 19
+    "prs": 20
   },
   "aisk": {
     "issues": 18,
-    "prs": 38
+    "prs": 37
   },
   "eendebakpt": {
     "issues": 22,
     "prs": 30
   },
   "encukou": {
-    "issues": 33,
+    "issues": 32,
     "prs": 17
   },
   "StanFromIreland": {
@@ -52,13 +52,13 @@
     "issues": 28,
     "prs": 19
   },
-  "rhettinger": {
-    "issues": 46,
-    "prs": 0
-  },
   "FFY00": {
     "issues": 35,
     "prs": 11
+  },
+  "rhettinger": {
+    "issues": 46,
+    "prs": 0
   },
   "picnixz": {
     "issues": 24,
@@ -84,45 +84,45 @@
     "issues": 27,
     "prs": 5
   },
-  "skirpichev": {
-    "issues": 22,
-    "prs": 5
+  "jaraco": {
+    "issues": 26,
+    "prs": 1
   },
   "barneygale": {
     "issues": 16,
     "prs": 11
   },
-  "jaraco": {
-    "issues": 26,
-    "prs": 1
-  },
   "zooba": {
     "issues": 26,
     "prs": 0
+  },
+  "skirpichev": {
+    "issues": 22,
+    "prs": 4
   },
   "nascheme": {
     "issues": 14,
     "prs": 11
   },
-  "cmaloney": {
-    "issues": 12,
-    "prs": 13
-  },
   "ronaldoussoren": {
     "issues": 22,
     "prs": 3
+  },
+  "cmaloney": {
+    "issues": 12,
+    "prs": 12
   },
   "devdanzin": {
     "issues": 21,
     "prs": 3
   },
-  "colesbury": {
-    "issues": 23,
-    "prs": 0
-  },
   "larryhastings": {
     "issues": 21,
     "prs": 2
+  },
+  "colesbury": {
+    "issues": 23,
+    "prs": 0
   },
   "brettcannon": {
     "issues": 21,
@@ -146,23 +146,27 @@
   },
   "johnslavik": {
     "issues": 12,
-    "prs": 7
+    "prs": 6
   },
   "cjerdonek": {
     "issues": 16,
+    "prs": 1
+  },
+  "corona10": {
+    "issues": 15,
     "prs": 1
   },
   "giampaolo": {
     "issues": 16,
     "prs": 0
   },
-  "corona10": {
-    "issues": 15,
-    "prs": 1
-  },
   "erlend-aasland": {
     "issues": 9,
     "prs": 7
+  },
+  "brandtbucher": {
+    "issues": 15,
+    "prs": 0
   },
   "gaogaotiantian": {
     "issues": 9,
@@ -176,14 +180,6 @@
     "issues": 15,
     "prs": 0
   },
-  "brandtbucher": {
-    "issues": 15,
-    "prs": 0
-  },
-  "iritkatriel": {
-    "issues": 10,
-    "prs": 4
-  },
   "vadmium": {
     "issues": 14,
     "prs": 0
@@ -191,6 +187,10 @@
   "rbtcollins": {
     "issues": 14,
     "prs": 0
+  },
+  "iritkatriel": {
+    "issues": 10,
+    "prs": 4
   },
   "ned-deily": {
     "issues": 12,
@@ -200,65 +200,73 @@
     "issues": 13,
     "prs": 0
   },
-  "DinoV": {
-    "issues": 9,
-    "prs": 3
-  },
   "hugovk": {
     "issues": 5,
     "prs": 7
   },
-  "abalkin": {
-    "issues": 11,
-    "prs": 0
-  },
-  "cocolato": {
-    "issues": 3,
-    "prs": 8
-  },
-  "Eclips4": {
-    "issues": 8,
+  "DinoV": {
+    "issues": 9,
     "prs": 3
   },
   "methane": {
     "issues": 7,
     "prs": 4
   },
+  "cocolato": {
+    "issues": 3,
+    "prs": 8
+  },
+  "abalkin": {
+    "issues": 11,
+    "prs": 0
+  },
+  "Eclips4": {
+    "issues": 8,
+    "prs": 3
+  },
   "warsaw": {
     "issues": 10,
     "prs": 0
-  },
-  "sethmlarson": {
-    "issues": 5,
-    "prs": 5
   },
   "carljm": {
     "issues": 9,
     "prs": 1
   },
+  "sethmlarson": {
+    "issues": 5,
+    "prs": 5
+  },
   "ethanfurman": {
     "issues": 10,
     "prs": 0
-  },
-  "mdboom": {
-    "issues": 7,
-    "prs": 2
   },
   "ezio-melotti": {
     "issues": 9,
     "prs": 0
   },
-  "asvetlov": {
-    "issues": 5,
-    "prs": 4
+  "smontanaro": {
+    "issues": 9,
+    "prs": 0
   },
   "isidentical": {
     "issues": 7,
     "prs": 2
   },
-  "smontanaro": {
-    "issues": 9,
-    "prs": 0
+  "asvetlov": {
+    "issues": 5,
+    "prs": 4
+  },
+  "mdboom": {
+    "issues": 7,
+    "prs": 2
+  },
+  "mhsmith": {
+    "issues": 7,
+    "prs": 1
+  },
+  "1st1": {
+    "issues": 6,
+    "prs": 2
   },
   "tomasr8": {
     "issues": 3,
@@ -268,43 +276,23 @@
     "issues": 6,
     "prs": 2
   },
-  "csabella": {
-    "issues": 8,
-    "prs": 0
-  },
-  "zware": {
-    "issues": 7,
-    "prs": 1
-  },
-  "mhsmith": {
-    "issues": 7,
-    "prs": 1
-  },
   "tirkarthi": {
     "issues": 8,
     "prs": 0
-  },
-  "1st1": {
-    "issues": 6,
-    "prs": 2
   },
   "orsenthil": {
     "issues": 4,
     "prs": 4
   },
-  "mpage": {
-    "issues": 4,
-    "prs": 3
-  },
-  "nedbat": {
-    "issues": 7,
+  "csabella": {
+    "issues": 8,
     "prs": 0
   },
   "Yhg1s": {
     "issues": 6,
     "prs": 1
   },
-  "ericvsmith": {
+  "zware": {
     "issues": 6,
     "prs": 1
   },
@@ -312,43 +300,23 @@
     "issues": 6,
     "prs": 1
   },
-  "scoder": {
-    "issues": 6,
+  "nedbat": {
+    "issues": 7,
     "prs": 0
   },
-  "diegorusso": {
+  "ericvsmith": {
     "issues": 6,
-    "prs": 0
-  },
-  "benjaminp": {
-    "issues": 6,
-    "prs": 0
-  },
-  "efimov-mikhail": {
-    "issues": 3,
-    "prs": 3
-  },
-  "gvanrossum": {
-    "issues": 5,
     "prs": 1
   },
-  "sweeneyde": {
-    "issues": 6,
-    "prs": 0
+  "mpage": {
+    "issues": 4,
+    "prs": 3
   },
   "hauntsaninja": {
     "issues": 6,
     "prs": 0
   },
-  "kumaraditya303": {
-    "issues": 4,
-    "prs": 2
-  },
-  "pfmoore": {
-    "issues": 6,
-    "prs": 0
-  },
-  "cjw296": {
+  "scoder": {
     "issues": 6,
     "prs": 0
   },
@@ -356,19 +324,43 @@
     "issues": 3,
     "prs": 3
   },
-  "itamaro": {
-    "issues": 1,
-    "prs": 4
+  "cjw296": {
+    "issues": 6,
+    "prs": 0
   },
-  "ngoldbaum": {
-    "issues": 4,
+  "gvanrossum": {
+    "issues": 5,
     "prs": 1
   },
-  "ambv": {
-    "issues": 5,
+  "diegorusso": {
+    "issues": 6,
+    "prs": 0
+  },
+  "pfmoore": {
+    "issues": 6,
+    "prs": 0
+  },
+  "efimov-mikhail": {
+    "issues": 3,
+    "prs": 3
+  },
+  "benjaminp": {
+    "issues": 6,
+    "prs": 0
+  },
+  "sweeneyde": {
+    "issues": 6,
     "prs": 0
   },
   "mdickinson": {
+    "issues": 5,
+    "prs": 0
+  },
+  "lysnikolaou": {
+    "issues": 3,
+    "prs": 2
+  },
+  "ambv": {
     "issues": 5,
     "prs": 0
   },
@@ -380,37 +372,21 @@
     "issues": 5,
     "prs": 0
   },
+  "ngoldbaum": {
+    "issues": 4,
+    "prs": 1
+  },
+  "kumaraditya303": {
+    "issues": 4,
+    "prs": 1
+  },
   "NekoAsakura": {
     "issues": 1,
     "prs": 4
   },
-  "lysnikolaou": {
-    "issues": 3,
-    "prs": 2
-  },
-  "jkloth": {
-    "issues": 4,
-    "prs": 0
-  },
-  "merwok": {
-    "issues": 4,
-    "prs": 0
-  },
-  "emmatyping": {
-    "issues": 3,
-    "prs": 1
-  },
-  "alex": {
-    "issues": 4,
-    "prs": 0
-  },
   "savannahostrowski": {
     "issues": 3,
     "prs": 1
-  },
-  "tim-one": {
-    "issues": 4,
-    "prs": 0
   },
   "CAM-Gerlach": {
     "issues": 3,
@@ -420,15 +396,31 @@
     "issues": 4,
     "prs": 0
   },
-  "chris-eibl": {
+  "emmatyping": {
     "issues": 3,
+    "prs": 1
+  },
+  "merwok": {
+    "issues": 4,
     "prs": 0
+  },
+  "jkloth": {
+    "issues": 4,
+    "prs": 0
+  },
+  "tim-one": {
+    "issues": 4,
+    "prs": 0
+  },
+  "alex": {
+    "issues": 4,
+    "prs": 0
+  },
+  "shihai1991": {
+    "issues": 2,
+    "prs": 1
   },
   "applio": {
-    "issues": 3,
-    "prs": 0
-  },
-  "matrixise": {
     "issues": 3,
     "prs": 0
   },
@@ -436,35 +428,15 @@
     "issues": 0,
     "prs": 3
   },
-  "shihai1991": {
-    "issues": 2,
-    "prs": 1
-  },
-  "JulienPalard": {
-    "issues": 3,
-    "prs": 0
-  },
-  "doerwalter": {
-    "issues": 2,
-    "prs": 1
+  "freakboy3742": {
+    "issues": 1,
+    "prs": 2
   },
   "malemburg": {
     "issues": 3,
     "prs": 0
   },
-  "Mariatta": {
-    "issues": 2,
-    "prs": 1
-  },
-  "nanjekyejoannah": {
-    "issues": 2,
-    "prs": 1
-  },
-  "freakboy3742": {
-    "issues": 1,
-    "prs": 2
-  },
-  "voidspace": {
+  "JulienPalard": {
     "issues": 3,
     "prs": 0
   },
@@ -472,27 +444,43 @@
     "issues": 3,
     "prs": 0
   },
+  "voidspace": {
+    "issues": 3,
+    "prs": 0
+  },
   "berkerpeksag": {
     "issues": 3,
     "prs": 0
+  },
+  "nanjekyejoannah": {
+    "issues": 2,
+    "prs": 1
+  },
+  "Mariatta": {
+    "issues": 2,
+    "prs": 1
   },
   "treyhunner": {
     "issues": 3,
     "prs": 0
   },
-  "sandrotosi": {
+  "doerwalter": {
     "issues": 2,
-    "prs": 0
-  },
-  "birkenfeld": {
-    "issues": 2,
-    "prs": 0
-  },
-  "pradyunsg": {
-    "issues": 1,
     "prs": 1
   },
-  "facundobatista": {
+  "matrixise": {
+    "issues": 3,
+    "prs": 0
+  },
+  "chris-eibl": {
+    "issues": 3,
+    "prs": 0
+  },
+  "itamaro": {
+    "issues": 1,
+    "prs": 2
+  },
+  "mitsuhiko": {
     "issues": 2,
     "prs": 0
   },
@@ -500,75 +488,39 @@
     "issues": 2,
     "prs": 0
   },
+  "facundobatista": {
+    "issues": 2,
+    "prs": 0
+  },
+  "pradyunsg": {
+    "issues": 1,
+    "prs": 1
+  },
   "cfbolz": {
     "issues": 2,
     "prs": 0
   },
-  "mitsuhiko": {
+  "birkenfeld": {
     "issues": 2,
     "prs": 0
-  },
-  "akuchling": {
-    "issues": 1,
-    "prs": 1
-  },
-  "vsajip": {
-    "issues": 1,
-    "prs": 1
   },
   "tpn": {
     "issues": 1,
     "prs": 1
   },
-  "dstufft": {
+  "akuchling": {
     "issues": 1,
+    "prs": 1
+  },
+  "sandrotosi": {
+    "issues": 2,
     "prs": 0
   },
-  "theller": {
+  "vsajip": {
     "issues": 1,
-    "prs": 0
+    "prs": 1
   },
   "pjenvey": {
-    "issues": 1,
-    "prs": 0
-  },
-  "brianquinlan": {
-    "issues": 1,
-    "prs": 0
-  },
-  "jackjansen": {
-    "issues": 1,
-    "prs": 0
-  },
-  "tjguk": {
-    "issues": 1,
-    "prs": 0
-  },
-  "swtaarrs": {
-    "issues": 1,
-    "prs": 0
-  },
-  "maxking": {
-    "issues": 1,
-    "prs": 0
-  },
-  "willingc": {
-    "issues": 1,
-    "prs": 0
-  },
-  "wolever": {
-    "issues": 1,
-    "prs": 0
-  },
-  "akheron": {
-    "issues": 1,
-    "prs": 0
-  },
-  "lisroach": {
-    "issues": 1,
-    "prs": 0
-  },
-  "freddrake": {
     "issues": 1,
     "prs": 0
   },
@@ -576,7 +528,55 @@
     "issues": 1,
     "prs": 0
   },
+  "akheron": {
+    "issues": 1,
+    "prs": 0
+  },
+  "swtaarrs": {
+    "issues": 1,
+    "prs": 0
+  },
+  "tjguk": {
+    "issues": 1,
+    "prs": 0
+  },
+  "maxking": {
+    "issues": 1,
+    "prs": 0
+  },
+  "wolever": {
+    "issues": 1,
+    "prs": 0
+  },
+  "freddrake": {
+    "issues": 1,
+    "prs": 0
+  },
+  "brianquinlan": {
+    "issues": 1,
+    "prs": 0
+  },
+  "lisroach": {
+    "issues": 1,
+    "prs": 0
+  },
+  "willingc": {
+    "issues": 1,
+    "prs": 0
+  },
+  "dstufft": {
+    "issues": 1,
+    "prs": 0
+  },
+  "jackjansen": {
+    "issues": 1,
+    "prs": 0
+  },
   "avassalotti": {
+    "issues": 1,
+    "prs": 0
+  },
+  "theller": {
     "issues": 1,
     "prs": 0
   }
